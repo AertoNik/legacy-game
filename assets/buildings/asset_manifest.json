@@ -1,0 +1,1997 @@
+{
+  "version": "1.0",
+  "scale": "1 glTF unit = 1 metre",
+  "axis": "Y-up, +Z front",
+  "factions": [
+    {
+      "id": "entrepreneur",
+      "english_name": "Entrepreneur",
+      "russian_name": "Предприниматель",
+      "progression": [
+        "E01",
+        "E02",
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "syndicate",
+      "english_name": "Syndicate",
+      "russian_name": "Мафиози",
+      "progression": [
+        "M01",
+        "M02",
+        "M03",
+        "M04"
+      ]
+    },
+    {
+      "id": "finance",
+      "english_name": "Finance",
+      "russian_name": "Финансист",
+      "progression": [
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ]
+    },
+    {
+      "id": "politics",
+      "english_name": "Political",
+      "russian_name": "Политик",
+      "progression": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ]
+    },
+    {
+      "id": "innovator",
+      "english_name": "Innovator",
+      "russian_name": "Инноватор",
+      "progression": [
+        "I01",
+        "I02",
+        "I03",
+        "I04"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "E01",
+      "faction": "entrepreneur",
+      "english_name": "Coffee House",
+      "russian_name": "Кофейня",
+      "category": "Business building exterior",
+      "tier": 1,
+      "progression_order": 1,
+      "role": "Стартовое заведение с витринами и уличной террасой.",
+      "visual_theme_tags": [
+        "striped awnings",
+        "terrace",
+        "zinc roof"
+      ],
+      "path_to_glb": "runtime/entrepreneur/entrepreneur_coffee_house.glb",
+      "path_to_blend": "source/entrepreneur/entrepreneur_coffee_house.blend",
+      "preview_image": "previews/entrepreneur/entrepreneur_coffee_house_three_quarter.png",
+      "views": {
+        "front": "previews/entrepreneur/entrepreneur_coffee_house_front.png",
+        "three_quarter": "previews/entrepreneur/entrepreneur_coffee_house_three_quarter.png",
+        "rear": "previews/entrepreneur/entrepreneur_coffee_house_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -5.25,
+          -5.4,
+          0.0
+        ],
+        "max": [
+          5.25,
+          5.4,
+          6.03
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          10.5,
+          10.8
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 6585,
+      "material_count": 7,
+      "texture_info": [
+        {
+          "name": "E01_Brick_LEGACY_masonry",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 25489
+        },
+        {
+          "name": "E01_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "E01_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 727308,
+        "mib": 0.69
+      },
+      "exported_primitive_count": 7,
+      "dimension_m": {
+        "width": 10.5,
+        "height": 6.03,
+        "depth": 10.8
+      },
+      "materials": [
+        "E01_Architectural_Finish",
+        "E01_Brass",
+        "E01_Brick",
+        "E01_Glazing",
+        "E01_Soft_Light",
+        "E01_Stone",
+        "E01_Wall"
+      ]
+    },
+    {
+      "id": "E02",
+      "faction": "entrepreneur",
+      "english_name": "Premium Restaurant",
+      "russian_name": "Премиальный ресторан",
+      "category": "Business building exterior",
+      "tier": 2,
+      "progression_order": 2,
+      "role": "Ресторан высокой кухни для вечерних встреч.",
+      "visual_theme_tags": [
+        "copper pavilion",
+        "porte-cochère",
+        "amber bays"
+      ],
+      "path_to_glb": "runtime/entrepreneur/entrepreneur_premium_restaurant.glb",
+      "path_to_blend": "source/entrepreneur/entrepreneur_premium_restaurant.blend",
+      "preview_image": "previews/entrepreneur/entrepreneur_premium_restaurant_three_quarter.png",
+      "views": {
+        "front": "previews/entrepreneur/entrepreneur_premium_restaurant_front.png",
+        "three_quarter": "previews/entrepreneur/entrepreneur_premium_restaurant_three_quarter.png",
+        "rear": "previews/entrepreneur/entrepreneur_premium_restaurant_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -7.45,
+          -6.75,
+          0.0
+        ],
+        "max": [
+          7.45,
+          6.75,
+          7.03
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          14.9,
+          13.5
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 7918,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "E02_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "E02_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 812464,
+        "mib": 0.77
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 14.9,
+        "height": 7.03,
+        "depth": 13.5
+      },
+      "materials": [
+        "E02_Architectural_Finish",
+        "E02_Brass",
+        "E02_Glazing",
+        "E02_Soft_Light",
+        "E02_Stone",
+        "E02_Wall"
+      ]
+    },
+    {
+      "id": "E03",
+      "faction": "entrepreneur",
+      "english_name": "Boutique Hotel",
+      "russian_name": "Бутик-отель",
+      "category": "Business building exterior",
+      "tier": 3,
+      "progression_order": 3,
+      "role": "Городской отель с парадным входом и приватными балконами.",
+      "visual_theme_tags": [
+        "mansard",
+        "oriel bays",
+        "hotel canopy"
+      ],
+      "path_to_glb": "runtime/entrepreneur/entrepreneur_boutique_hotel.glb",
+      "path_to_blend": "source/entrepreneur/entrepreneur_boutique_hotel.blend",
+      "preview_image": "previews/entrepreneur/entrepreneur_boutique_hotel_three_quarter.png",
+      "views": {
+        "front": "previews/entrepreneur/entrepreneur_boutique_hotel_front.png",
+        "three_quarter": "previews/entrepreneur/entrepreneur_boutique_hotel_three_quarter.png",
+        "rear": "previews/entrepreneur/entrepreneur_boutique_hotel_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -6.75,
+          -7.5,
+          0.0
+        ],
+        "max": [
+          6.75,
+          7.5,
+          14.31
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          13.5,
+          15.0
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 11470,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "E03_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "E03_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 1227184,
+        "mib": 1.17
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 13.5,
+        "height": 14.31,
+        "depth": 15.0
+      },
+      "materials": [
+        "E03_Architectural_Finish",
+        "E03_Brass",
+        "E03_Glazing",
+        "E03_Soft_Light",
+        "E03_Stone",
+        "E03_Wall"
+      ]
+    },
+    {
+      "id": "E04",
+      "faction": "entrepreneur",
+      "english_name": "Commercial Center",
+      "russian_name": "Торговый центр",
+      "category": "Business building exterior",
+      "tier": 4,
+      "progression_order": 4,
+      "role": "Масштабный торговый актив с центральным пассажем.",
+      "visual_theme_tags": [
+        "barrel atrium",
+        "stepped wings",
+        "retail promenade"
+      ],
+      "path_to_glb": "runtime/entrepreneur/entrepreneur_commercial_center.glb",
+      "path_to_blend": "source/entrepreneur/entrepreneur_commercial_center.blend",
+      "preview_image": "previews/entrepreneur/entrepreneur_commercial_center_three_quarter.png",
+      "views": {
+        "front": "previews/entrepreneur/entrepreneur_commercial_center_front.png",
+        "three_quarter": "previews/entrepreneur/entrepreneur_commercial_center_three_quarter.png",
+        "rear": "previews/entrepreneur/entrepreneur_commercial_center_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -12.8,
+          -10.2,
+          0.0
+        ],
+        "max": [
+          12.8,
+          10.2,
+          11.113
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          25.6,
+          20.4
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 15497,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "E04_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "E04_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 1461424,
+        "mib": 1.39
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 25.6,
+        "height": 11.113,
+        "depth": 20.4
+      },
+      "materials": [
+        "E04_Architectural_Finish",
+        "E04_Brass",
+        "E04_Glazing",
+        "E04_Soft_Light",
+        "E04_Stone",
+        "E04_Wall"
+      ]
+    },
+    {
+      "id": "M01",
+      "faction": "syndicate",
+      "english_name": "Billiard Club",
+      "russian_name": "Бильярдный клуб",
+      "category": "Business building exterior",
+      "tier": 1,
+      "progression_order": 1,
+      "role": "Камерный клуб для приватных встреч и знакомства с фракцией.",
+      "visual_theme_tags": [
+        "brick corner",
+        "green shutters",
+        "billiards crest"
+      ],
+      "path_to_glb": "runtime/syndicate/syndicate_billiard_club.glb",
+      "path_to_blend": "source/syndicate/syndicate_billiard_club.blend",
+      "preview_image": "previews/syndicate/syndicate_billiard_club_three_quarter.png",
+      "views": {
+        "front": "previews/syndicate/syndicate_billiard_club_front.png",
+        "three_quarter": "previews/syndicate/syndicate_billiard_club_three_quarter.png",
+        "rear": "previews/syndicate/syndicate_billiard_club_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -5.25,
+          -5.0,
+          0.0
+        ],
+        "max": [
+          5.25,
+          5.0,
+          5.995
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          10.5,
+          10
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 6464,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "M01_Brick_LEGACY_masonry",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 25489
+        },
+        {
+          "name": "M01_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 575428,
+        "mib": 0.55
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 10.5,
+        "height": 5.995,
+        "depth": 10
+      },
+      "materials": [
+        "M01_Architectural_Finish",
+        "M01_Brass",
+        "M01_Brick",
+        "M01_Glazing",
+        "M01_Soft_Light",
+        "M01_Stone"
+      ]
+    },
+    {
+      "id": "M02",
+      "faction": "syndicate",
+      "english_name": "Night Club",
+      "russian_name": "Ночной клуб",
+      "category": "Business building exterior",
+      "tier": 2,
+      "progression_order": 2,
+      "role": "Вечерний клуб с театральным ар-деко входом.",
+      "visual_theme_tags": [
+        "art deco",
+        "stepped pylons",
+        "violet marquee"
+      ],
+      "path_to_glb": "runtime/syndicate/syndicate_night_club.glb",
+      "path_to_blend": "source/syndicate/syndicate_night_club.blend",
+      "preview_image": "previews/syndicate/syndicate_night_club_three_quarter.png",
+      "views": {
+        "front": "previews/syndicate/syndicate_night_club_front.png",
+        "three_quarter": "previews/syndicate/syndicate_night_club_three_quarter.png",
+        "rear": "previews/syndicate/syndicate_night_club_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -6.75,
+          -6.0,
+          0.0
+        ],
+        "max": [
+          6.75,
+          6.0,
+          8.29
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          13.5,
+          12
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 3550,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "M02_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "M02_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 442856,
+        "mib": 0.42
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 13.5,
+        "height": 8.29,
+        "depth": 12
+      },
+      "materials": [
+        "M02_Architectural_Finish",
+        "M02_Brass",
+        "M02_Glazing",
+        "M02_Soft_Light",
+        "M02_Stone",
+        "M02_Wall"
+      ]
+    },
+    {
+      "id": "M03",
+      "faction": "syndicate",
+      "english_name": "Private Elite Club",
+      "russian_name": "Закрытый элитный клуб",
+      "category": "Business building exterior",
+      "tier": 3,
+      "progression_order": 3,
+      "role": "Частный клуб с закрытой террасой и парадной лестницей.",
+      "visual_theme_tags": [
+        "townhouse",
+        "paired bays",
+        "members terrace"
+      ],
+      "path_to_glb": "runtime/syndicate/syndicate_private_elite_club.glb",
+      "path_to_blend": "source/syndicate/syndicate_private_elite_club.blend",
+      "preview_image": "previews/syndicate/syndicate_private_elite_club_three_quarter.png",
+      "views": {
+        "front": "previews/syndicate/syndicate_private_elite_club_front.png",
+        "three_quarter": "previews/syndicate/syndicate_private_elite_club_three_quarter.png",
+        "rear": "previews/syndicate/syndicate_private_elite_club_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -7.75,
+          -7.3,
+          0.0
+        ],
+        "max": [
+          7.75,
+          7.3,
+          9.97
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          15.5,
+          14.6
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 9043,
+      "material_count": 7,
+      "texture_info": [
+        {
+          "name": "M03_Brick_LEGACY_masonry",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 25489
+        },
+        {
+          "name": "M03_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "M03_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 954448,
+        "mib": 0.91
+      },
+      "exported_primitive_count": 7,
+      "dimension_m": {
+        "width": 15.5,
+        "height": 9.97,
+        "depth": 14.6
+      },
+      "materials": [
+        "M03_Architectural_Finish",
+        "M03_Brass",
+        "M03_Brick",
+        "M03_Glazing",
+        "M03_Soft_Light",
+        "M03_Stone",
+        "M03_Wall"
+      ]
+    },
+    {
+      "id": "M04",
+      "faction": "syndicate",
+      "english_name": "Syndicate Residence",
+      "russian_name": "Резиденция синдиката",
+      "category": "Business building exterior",
+      "tier": 4,
+      "progression_order": 4,
+      "role": "Парадная резиденция с частным двором и охраняемым въездом.",
+      "visual_theme_tags": [
+        "palazzo",
+        "iron court",
+        "tall pavilion roofs"
+      ],
+      "path_to_glb": "runtime/syndicate/syndicate_syndicate_residence.glb",
+      "path_to_blend": "source/syndicate/syndicate_syndicate_residence.blend",
+      "preview_image": "previews/syndicate/syndicate_syndicate_residence_three_quarter.png",
+      "views": {
+        "front": "previews/syndicate/syndicate_syndicate_residence_front.png",
+        "three_quarter": "previews/syndicate/syndicate_syndicate_residence_three_quarter.png",
+        "rear": "previews/syndicate/syndicate_syndicate_residence_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -12.7,
+          -10.55,
+          0.0
+        ],
+        "max": [
+          12.7,
+          10.55,
+          13.42
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          25.4,
+          21.1
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 16774,
+      "material_count": 7,
+      "texture_info": [
+        {
+          "name": "M04_Brick_LEGACY_masonry",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 25489
+        },
+        {
+          "name": "M04_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "M04_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 1804228,
+        "mib": 1.72
+      },
+      "exported_primitive_count": 7,
+      "dimension_m": {
+        "width": 25.4,
+        "height": 13.42,
+        "depth": 21.1
+      },
+      "materials": [
+        "M04_Architectural_Finish",
+        "M04_Brass",
+        "M04_Brick",
+        "M04_Glazing",
+        "M04_Soft_Light",
+        "M04_Stone",
+        "M04_Wall"
+      ]
+    },
+    {
+      "id": "F01",
+      "faction": "finance",
+      "english_name": "Financial Office",
+      "russian_name": "Финансовое бюро",
+      "category": "Business building exterior",
+      "tier": 1,
+      "progression_order": 1,
+      "role": "Небольшое бюро для первых консультаций и расчётов.",
+      "visual_theme_tags": [
+        "granite",
+        "vertical directory",
+        "compact bays"
+      ],
+      "path_to_glb": "runtime/finance/finance_financial_office.glb",
+      "path_to_blend": "source/finance/finance_financial_office.blend",
+      "preview_image": "previews/finance/finance_financial_office_three_quarter.png",
+      "views": {
+        "front": "previews/finance/finance_financial_office_front.png",
+        "three_quarter": "previews/finance/finance_financial_office_three_quarter.png",
+        "rear": "previews/finance/finance_financial_office_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -5.3,
+          -5.3,
+          0.0
+        ],
+        "max": [
+          5.3,
+          5.3,
+          7.012
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          10.6,
+          10.6
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 3974,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "F01_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "F01_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 467168,
+        "mib": 0.45
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 10.6,
+        "height": 7.012,
+        "depth": 10.6
+      },
+      "materials": [
+        "F01_Architectural_Finish",
+        "F01_Brass",
+        "F01_Glazing",
+        "F01_Soft_Light",
+        "F01_Stone",
+        "F01_Wall"
+      ]
+    },
+    {
+      "id": "F02",
+      "faction": "finance",
+      "english_name": "Brokerage Firm",
+      "russian_name": "Брокерская компания",
+      "category": "Business building exterior",
+      "tier": 2,
+      "progression_order": 2,
+      "role": "Городская брокерская контора с котировочным табло.",
+      "visual_theme_tags": [
+        "corner exchange",
+        "ticker",
+        "brass mullions"
+      ],
+      "path_to_glb": "runtime/finance/finance_brokerage_firm.glb",
+      "path_to_blend": "source/finance/finance_brokerage_firm.blend",
+      "preview_image": "previews/finance/finance_brokerage_firm_three_quarter.png",
+      "views": {
+        "front": "previews/finance/finance_brokerage_firm_front.png",
+        "three_quarter": "previews/finance/finance_brokerage_firm_three_quarter.png",
+        "rear": "previews/finance/finance_brokerage_firm_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -8.0,
+          -7.0,
+          0.0
+        ],
+        "max": [
+          8.0,
+          7.0,
+          9.852
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          16,
+          14
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 6879,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "F02_Brick_LEGACY_masonry",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 25489
+        },
+        {
+          "name": "F02_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 751444,
+        "mib": 0.72
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 16,
+        "height": 9.852,
+        "depth": 14
+      },
+      "materials": [
+        "F02_Architectural_Finish",
+        "F02_Brass",
+        "F02_Brick",
+        "F02_Glazing",
+        "F02_Soft_Light",
+        "F02_Stone"
+      ]
+    },
+    {
+      "id": "F03",
+      "faction": "finance",
+      "english_name": "Private Bank",
+      "russian_name": "Частный банк",
+      "category": "Business building exterior",
+      "tier": 3,
+      "progression_order": 3,
+      "role": "Каменный банк с колонным портиком и высоким порталом.",
+      "visual_theme_tags": [
+        "temple front",
+        "colonnade",
+        "bronze vault emblem"
+      ],
+      "path_to_glb": "runtime/finance/finance_private_bank.glb",
+      "path_to_blend": "source/finance/finance_private_bank.blend",
+      "preview_image": "previews/finance/finance_private_bank_three_quarter.png",
+      "views": {
+        "front": "previews/finance/finance_private_bank_front.png",
+        "three_quarter": "previews/finance/finance_private_bank_three_quarter.png",
+        "rear": "previews/finance/finance_private_bank_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -9.5,
+          -8.4,
+          0.0
+        ],
+        "max": [
+          9.5,
+          8.4,
+          10.657
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          19.0,
+          16.8
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 11474,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "F03_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "F03_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 1355336,
+        "mib": 1.29
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 19.0,
+        "height": 10.658,
+        "depth": 16.8
+      },
+      "materials": [
+        "F03_Architectural_Finish",
+        "F03_Brass",
+        "F03_Glazing",
+        "F03_Soft_Light",
+        "F03_Stone",
+        "F03_Wall"
+      ]
+    },
+    {
+      "id": "F04",
+      "faction": "finance",
+      "english_name": "Investment Fund HQ",
+      "russian_name": "Штаб инвестиционного фонда",
+      "category": "Business building exterior",
+      "tier": 4,
+      "progression_order": 4,
+      "role": "Головной офис международного инвестиционного фонда.",
+      "visual_theme_tags": [
+        "stepped skyscraper",
+        "stone ribs",
+        "lantern crown"
+      ],
+      "path_to_glb": "runtime/finance/finance_investment_fund_hq.glb",
+      "path_to_blend": "source/finance/finance_investment_fund_hq.blend",
+      "preview_image": "previews/finance/finance_investment_fund_hq_three_quarter.png",
+      "views": {
+        "front": "previews/finance/finance_investment_fund_hq_front.png",
+        "three_quarter": "previews/finance/finance_investment_fund_hq_three_quarter.png",
+        "rear": "previews/finance/finance_investment_fund_hq_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -11.75,
+          -10.85,
+          0.0
+        ],
+        "max": [
+          11.75,
+          10.85,
+          29.6
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          23.5,
+          21.7
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 11976,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "F04_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "F04_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 1297024,
+        "mib": 1.24
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 23.5,
+        "height": 29.6,
+        "depth": 21.7
+      },
+      "materials": [
+        "F04_Architectural_Finish",
+        "F04_Brass",
+        "F04_Glazing",
+        "F04_Soft_Light",
+        "F04_Stone",
+        "F04_Wall"
+      ]
+    },
+    {
+      "id": "P01",
+      "faction": "politics",
+      "english_name": "Public Reception Office",
+      "russian_name": "Общественная приёмная",
+      "category": "Business building exterior",
+      "tier": 1,
+      "progression_order": 1,
+      "role": "Открытая общественная приёмная с доступной площадью у входа.",
+      "visual_theme_tags": [
+        "arcade",
+        "terracotta",
+        "civic pennants"
+      ],
+      "path_to_glb": "runtime/politics/politics_public_reception_office.glb",
+      "path_to_blend": "source/politics/politics_public_reception_office.blend",
+      "preview_image": "previews/politics/politics_public_reception_office_three_quarter.png",
+      "views": {
+        "front": "previews/politics/politics_public_reception_office_front.png",
+        "three_quarter": "previews/politics/politics_public_reception_office_three_quarter.png",
+        "rear": "previews/politics/politics_public_reception_office_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -6.6,
+          -5.5,
+          0.0
+        ],
+        "max": [
+          6.6,
+          5.5,
+          6.678
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          13.2,
+          11.0
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 7201,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "P01_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "P01_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 743916,
+        "mib": 0.71
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 13.2,
+        "height": 6.677,
+        "depth": 11.0
+      },
+      "materials": [
+        "P01_Architectural_Finish",
+        "P01_Brass",
+        "P01_Glazing",
+        "P01_Soft_Light",
+        "P01_Stone",
+        "P01_Wall"
+      ]
+    },
+    {
+      "id": "P02",
+      "faction": "politics",
+      "english_name": "Policy Institute",
+      "russian_name": "Аналитический институт",
+      "category": "Business building exterior",
+      "tier": 2,
+      "progression_order": 2,
+      "role": "Аналитический институт с центральной ротондой.",
+      "visual_theme_tags": [
+        "rotunda",
+        "verdigris dome",
+        "library wings"
+      ],
+      "path_to_glb": "runtime/politics/politics_policy_institute.glb",
+      "path_to_blend": "source/politics/politics_policy_institute.blend",
+      "preview_image": "previews/politics/politics_policy_institute_three_quarter.png",
+      "views": {
+        "front": "previews/politics/politics_policy_institute_front.png",
+        "three_quarter": "previews/politics/politics_policy_institute_three_quarter.png",
+        "rear": "previews/politics/politics_policy_institute_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -9.55,
+          -8.125,
+          0.0
+        ],
+        "max": [
+          9.55,
+          8.125,
+          10.75
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          19.1,
+          16.25
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 10297,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "P02_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "P02_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 1063820,
+        "mib": 1.01
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 19.1,
+        "height": 10.75,
+        "depth": 16.25
+      },
+      "materials": [
+        "P02_Architectural_Finish",
+        "P02_Brass",
+        "P02_Glazing",
+        "P02_Soft_Light",
+        "P02_Stone",
+        "P02_Wall"
+      ]
+    },
+    {
+      "id": "P03",
+      "faction": "politics",
+      "english_name": "Party Headquarters",
+      "russian_name": "Партийный штаб",
+      "category": "Business building exterior",
+      "tier": 3,
+      "progression_order": 3,
+      "role": "Представительский штаб с башней и флаговым балконом.",
+      "visual_theme_tags": [
+        "clock tower",
+        "banners",
+        "civic plaza"
+      ],
+      "path_to_glb": "runtime/politics/politics_party_headquarters.glb",
+      "path_to_blend": "source/politics/politics_party_headquarters.blend",
+      "preview_image": "previews/politics/politics_party_headquarters_three_quarter.png",
+      "views": {
+        "front": "previews/politics/politics_party_headquarters_front.png",
+        "three_quarter": "previews/politics/politics_party_headquarters_three_quarter.png",
+        "rear": "previews/politics/politics_party_headquarters_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -10.5,
+          -8.8,
+          0.0
+        ],
+        "max": [
+          10.5,
+          8.8,
+          14.08
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          21.0,
+          17.6
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 10383,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "P03_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "P03_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 1063032,
+        "mib": 1.01
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 21.0,
+        "height": 14.08,
+        "depth": 17.6
+      },
+      "materials": [
+        "P03_Architectural_Finish",
+        "P03_Brass",
+        "P03_Glazing",
+        "P03_Soft_Light",
+        "P03_Stone",
+        "P03_Wall"
+      ]
+    },
+    {
+      "id": "P04",
+      "faction": "politics",
+      "english_name": "Diplomatic Center",
+      "russian_name": "Дипломатический центр",
+      "category": "Business building exterior",
+      "tier": 4,
+      "progression_order": 4,
+      "role": "Международный центр переговоров с дворцовым двором.",
+      "visual_theme_tags": [
+        "palace court",
+        "three pavilions",
+        "heraldic flags"
+      ],
+      "path_to_glb": "runtime/politics/politics_diplomatic_center.glb",
+      "path_to_blend": "source/politics/politics_diplomatic_center.blend",
+      "preview_image": "previews/politics/politics_diplomatic_center_three_quarter.png",
+      "views": {
+        "front": "previews/politics/politics_diplomatic_center_front.png",
+        "three_quarter": "previews/politics/politics_diplomatic_center_three_quarter.png",
+        "rear": "previews/politics/politics_diplomatic_center_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -14.3,
+          -11.9,
+          0.0
+        ],
+        "max": [
+          14.3,
+          11.9,
+          14.88
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          28.6,
+          23.8
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 16741,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "P04_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "P04_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 2042988,
+        "mib": 1.95
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 28.6,
+        "height": 14.88,
+        "depth": 23.8
+      },
+      "materials": [
+        "P04_Architectural_Finish",
+        "P04_Brass",
+        "P04_Glazing",
+        "P04_Soft_Light",
+        "P04_Stone",
+        "P04_Wall"
+      ]
+    },
+    {
+      "id": "I01",
+      "faction": "innovator",
+      "english_name": "IT Studio",
+      "russian_name": "IT-студия",
+      "category": "Business building exterior",
+      "tier": 1,
+      "progression_order": 1,
+      "role": "Компактная студия разработки с открытой витриной.",
+      "visual_theme_tags": [
+        "offset boxes",
+        "solar canopy",
+        "teal frame"
+      ],
+      "path_to_glb": "runtime/innovator/innovator_it_studio.glb",
+      "path_to_blend": "source/innovator/innovator_it_studio.blend",
+      "preview_image": "previews/innovator/innovator_it_studio_three_quarter.png",
+      "views": {
+        "front": "previews/innovator/innovator_it_studio_front.png",
+        "three_quarter": "previews/innovator/innovator_it_studio_three_quarter.png",
+        "rear": "previews/innovator/innovator_it_studio_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -5.9,
+          -5.75,
+          0.0
+        ],
+        "max": [
+          5.9,
+          5.75,
+          6.642
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          11.8,
+          11.5
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 3710,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "I01_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "I01_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 415368,
+        "mib": 0.4
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 11.8,
+        "height": 6.642,
+        "depth": 11.5
+      },
+      "materials": [
+        "I01_Architectural_Finish",
+        "I01_Brass",
+        "I01_Glazing",
+        "I01_Soft_Light",
+        "I01_Stone",
+        "I01_Wall"
+      ]
+    },
+    {
+      "id": "I02",
+      "faction": "innovator",
+      "english_name": "Research Lab",
+      "russian_name": "Исследовательская лаборатория",
+      "category": "Business building exterior",
+      "tier": 2,
+      "progression_order": 2,
+      "role": "Исследовательский центр с остеклённой центральной галереей.",
+      "visual_theme_tags": [
+        "clean lab pods",
+        "glass spine",
+        "roof vents"
+      ],
+      "path_to_glb": "runtime/innovator/innovator_research_lab.glb",
+      "path_to_blend": "source/innovator/innovator_research_lab.blend",
+      "preview_image": "previews/innovator/innovator_research_lab_three_quarter.png",
+      "views": {
+        "front": "previews/innovator/innovator_research_lab_front.png",
+        "three_quarter": "previews/innovator/innovator_research_lab_three_quarter.png",
+        "rear": "previews/innovator/innovator_research_lab_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -9.8,
+          -8.15,
+          0.0
+        ],
+        "max": [
+          9.8,
+          8.15,
+          7.283
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          19.6,
+          16.3
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 7237,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "I02_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "I02_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 682580,
+        "mib": 0.65
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 19.6,
+        "height": 7.283,
+        "depth": 16.3
+      },
+      "materials": [
+        "I02_Architectural_Finish",
+        "I02_Brass",
+        "I02_Glazing",
+        "I02_Soft_Light",
+        "I02_Stone",
+        "I02_Wall"
+      ]
+    },
+    {
+      "id": "I03",
+      "faction": "innovator",
+      "english_name": "Robotics Company",
+      "russian_name": "Робототехническая компания",
+      "category": "Business building exterior",
+      "tier": 3,
+      "progression_order": 3,
+      "role": "Производственная лаборатория с демонстрационным ангаром.",
+      "visual_theme_tags": [
+        "sawtooth roofs",
+        "loading doors",
+        "gantry"
+      ],
+      "path_to_glb": "runtime/innovator/innovator_robotics_company.glb",
+      "path_to_blend": "source/innovator/innovator_robotics_company.blend",
+      "preview_image": "previews/innovator/innovator_robotics_company_three_quarter.png",
+      "views": {
+        "front": "previews/innovator/innovator_robotics_company_front.png",
+        "three_quarter": "previews/innovator/innovator_robotics_company_three_quarter.png",
+        "rear": "previews/innovator/innovator_robotics_company_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -12.35,
+          -9.5,
+          0.0
+        ],
+        "max": [
+          12.35,
+          9.5,
+          8.17
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          24.7,
+          19.0
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 4894,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "I03_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "I03_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 572632,
+        "mib": 0.55
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 24.7,
+        "height": 8.17,
+        "depth": 19.0
+      },
+      "materials": [
+        "I03_Architectural_Finish",
+        "I03_Brass",
+        "I03_Glazing",
+        "I03_Soft_Light",
+        "I03_Stone",
+        "I03_Wall"
+      ]
+    },
+    {
+      "id": "I04",
+      "faction": "innovator",
+      "english_name": "Tech Corporation HQ",
+      "russian_name": "Штаб технологической корпорации",
+      "category": "Business building exterior",
+      "tier": 4,
+      "progression_order": 4,
+      "role": "Штаб-квартира с двумя башнями, воздушным переходом и зелёным подиумом.",
+      "visual_theme_tags": [
+        "paired towers",
+        "skybridge",
+        "planted podium"
+      ],
+      "path_to_glb": "runtime/innovator/innovator_tech_corporation_hq.glb",
+      "path_to_blend": "source/innovator/innovator_tech_corporation_hq.blend",
+      "preview_image": "previews/innovator/innovator_tech_corporation_hq_three_quarter.png",
+      "views": {
+        "front": "previews/innovator/innovator_tech_corporation_hq_front.png",
+        "three_quarter": "previews/innovator/innovator_tech_corporation_hq_three_quarter.png",
+        "rear": "previews/innovator/innovator_tech_corporation_hq_rear.png"
+      },
+      "pivot": {
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "reference": "ground center",
+        "front": "+Z in glTF, -Y in Blender"
+      },
+      "bounds_blender_m": {
+        "min": [
+          -13.8,
+          -11.4,
+          0.0
+        ],
+        "max": [
+          13.8,
+          11.4,
+          23.802
+        ]
+      },
+      "recommended_use": {
+        "scene": "grid/parcel placement",
+        "footprint_m": [
+          27.6,
+          22.8
+        ],
+        "visibility": "orthographic city camera; entrances located on the marked front"
+      },
+      "notes": "Exterior shell, opaque stylized glazing, freestanding lot base. Materials batched by surface.",
+      "triangle_count": 8226,
+      "material_count": 6,
+      "texture_info": [
+        {
+          "name": "I04_Stone_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        },
+        {
+          "name": "I04_Wall_LEGACY_stone",
+          "dimensions": [
+            256,
+            256
+          ],
+          "format": "image/png",
+          "packed": true,
+          "bytes": 54727
+        }
+      ],
+      "approximate_file_size": {
+        "bytes": 792068,
+        "mib": 0.76
+      },
+      "exported_primitive_count": 6,
+      "dimension_m": {
+        "width": 27.6,
+        "height": 23.802,
+        "depth": 22.8
+      },
+      "materials": [
+        "I04_Architectural_Finish",
+        "I04_Brass",
+        "I04_Glazing",
+        "I04_Soft_Light",
+        "I04_Stone",
+        "I04_Wall"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# LEGACY — публикуется только игровая сборка (allowlist).
+# Всё в корне игнорируется, кроме перечисленного ниже.
+/*
+!/.gitignore
+!/.github/
+!/README.md
+!/index.html
+!/css/
+!/js/
+!/vendor/
+!/assets/
+
+# Никогда не публикуются, даже внутри разрешённых папок
+.DS_Store
+*.blend
+*.blend1
+*.zip
+*.7z
+*.rar
+*.psd
+*.py
+*.log
+*.tmp
+*.bak
+*~
+.env*
+*.pem
+*.key

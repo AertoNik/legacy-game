@@ -1,0 +1,52 @@
+# Публикация LEGACY на GitHub Pages при каждом push в main (и вручную через Actions → Run workflow).
+# На сайт попадает только игровая сборка: index.html, css/, js/, vendor/, assets/.
+name: Deploy LEGACY to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Assemble game build
+        run: |
+          set -euo pipefail
+          mkdir _site
+          cp -R index.html css js vendor assets _site/
+          find _site -name '.DS_Store' -delete
+          bad=$(find _site -type f \( -iname '*.blend' -o -iname '*.blend1' -o -iname '*.zip' -o -iname '*.py' -o -iname '.env*' -o -iname '*.pem' -o -iname '*.key' \))
+          if [ -n "$bad" ]; then echo "Forbidden files in build:"; echo "$bad"; exit 1; fi
+          big=$(find _site -type f -size +90M)
+          if [ -n "$big" ]; then echo "Files over 90 MB:"; echo "$big"; exit 1; fi
+          echo "Files: $(find _site -type f | wc -l)"
+          du -sh _site
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload build
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
